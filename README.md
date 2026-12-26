@@ -14,6 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-I'm Maryam, a student at LIPIA Jakarta learning analytics. I like figuring out why something went wrong and trying another way when the first fix doesn't work. Understanding the problem clearly helps make better decisions.
+I'm Maryam, a student at LIPIA Jakarta learning analytics. I like figuring out why something went wrong and trying another way when the first fix doesn't work.
+Understanding the problem clearly helps make better decisions.
 
 Tools I'm currently learning and using are spreadsheets, SQL, Tableau, and Google Workspace.
